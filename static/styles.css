@@ -1,0 +1,93 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    overflow: hidden; /* Desktop Fix: No scrolling */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.glass-container {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 40px;
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+}
+
+h1 { 
+    color: #2ecc71; 
+    margin-bottom: 30px; 
+    font-weight: 600; 
+    letter-spacing: 2px;
+    font-size: 1.6rem;
+}
+
+.form-label { font-size: 0.85rem; color: #efefef; display: flex; align-items: center; gap: 8px; font-weight: 500;}
+.icon-box { color: #2ecc71; font-size: 0.9rem;}
+
+.form-control { 
+    background: rgba(238, 238, 238, 0.95); 
+    border-radius: 12px; 
+    border: none;
+    padding: 12px;
+    font-size: 0.95rem;
+}
+
+.btn-predict {
+    background: #2ecc71;
+    color: white;
+    padding: 14px 45px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-predict:hover { background: #27ae60; transform: scale(1.03); }
+
+/* Result Area */
+.result-card {
+    margin-top: 30px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+/* Red Crop Name - This targets ONLY the word from {{ result }} */
+.crop-name {
+    color: #e74c3c; /* Professional Red */
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.placeholder-text {
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #777 !important;
+}
